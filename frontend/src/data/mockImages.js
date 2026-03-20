@@ -75,3 +75,6 @@ export const mockImages = [
     createdAt: new Date(Date.now() - 6 * 24 * 60 * 60 * 1000), // 6 days ago
   },
 ];
+
+
+
