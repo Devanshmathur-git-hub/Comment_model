@@ -224,3 +224,6 @@ export default function ImageCommentSection({ image, onCommentSubmit, onLike, on
     </div>
   );
 }
+
+
+
