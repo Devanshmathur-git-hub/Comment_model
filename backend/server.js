@@ -50,6 +50,7 @@ const images = [
     comments: [],
   },
   {
+    
     id: '6',
     url: 'https://insightfultechnologies.com/wp-content/uploads/2025/03/5-1.png',
     title: 'Manager',
